@@ -70,6 +70,10 @@ A curated list of delightful HapiJS [packages](#packages) and [resources](#resou
 
 - [`@glidemq/hapi`](https://github.com/avifenesh/glidemq-hapi) - Queue management plugin for [glide-mq](https://github.com/avifenesh/glide-mq) with 21 REST API endpoints, SSE events, serverless producer support, and in-memory testing mode. Built on Valkey/Redis Streams.
 
+### Payments
+
+- [`hapi-plandalf`](https://github.com/plandalf/hapi-plandalf) - View helpers for a Buy button, a checkout in the page and a deadline timer.
+
 ## Others
 
 ### API designs
